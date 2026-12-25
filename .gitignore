@@ -1,21 +1,30 @@
-# Python cache and bytecode
+# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Virtual environments
 .venv/
+venv/
+.env
 
-# IDE/editor files
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
 .vscode/
 .idea/
 
-# Datasets or large data files
-*.csv
-*.xlsx
-data/
+# Operating systems
+.DS_Store
+Thumbs.db
 
-# Logs
-*.log
-
-# Environment files
-.env
+# NameThatLLM
+/NameThatLLM/data/raw/
+/NameThatLLM/data/processed/
+/NameThatLLM/data/features/
+/NameThatLLM/checkpoints/
+/NameThatLLM/experiments/
+/NameThatLLM/submissions/

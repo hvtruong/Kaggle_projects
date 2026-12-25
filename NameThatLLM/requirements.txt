@@ -1,0 +1,39 @@
+# Data manipulation and numerical computing
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+lightgbm
+xgboost
+catboost
+
+# Natural language processing
+nltk
+regex
+
+# Deep learning and transformers
+torch
+transformers
+datasets
+accelerate
+sentence-transformers
+
+# Visualization
+matplotlib
+seaborn
+
+# Experiment utilities
+pyyaml
+joblib
+tqdm
+optuna
+
+# Development
+jupyterlab
+ipykernel
+pytest
+
+# Kaggle
+kaggle
