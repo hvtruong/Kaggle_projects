@@ -2,6 +2,7 @@
 numpy
 pandas
 scipy
+pyarrow
 
 # Machine learning
 scikit-learn
@@ -30,10 +31,11 @@ joblib
 tqdm
 optuna
 
-# Development
+# Development and testing
 jupyterlab
 ipykernel
 pytest
 
 # Kaggle
 kaggle
+kagglehub
